@@ -40,23 +40,12 @@ PCB Design            : KiCad, Altium Designer
 
 ## Stats
 
-<!-- Light Mode Stats -->
 <p align="center">
-  <a href="https://github.com/nhat092005#gh-light-mode-only">
-    <img width="49%" src="./profile/top-langs-light.svg#gh-light-mode-only" alt="Most Used Languages" />
-  </a>
-  <a href="https://github.com/nhat092005#gh-light-mode-only">
-    <img width="49%" src="./profile/stats-light.svg#gh-light-mode-only" alt="GitHub Stats" />
-  </a>
-</p>
-
-<!-- Dark Mode Stats -->
-<p align="center">
-  <a href="https://github.com/nhat092005#gh-dark-mode-only">
-    <img width="49%" src="./profile/top-langs-dark.svg#gh-dark-mode-only" alt="Most Used Languages" />
-  </a>
-  <a href="https://github.com/nhat092005#gh-dark-mode-only">
-    <img width="49%" src="./profile/stats-dark.svg#gh-dark-mode-only" alt="GitHub Stats" />
+  <a href="https://github.com/nhat092005/github-stats">
+    <img width="49%" src="https://raw.githubusercontent.com/nhat092005/github-stats/generated/overview.svg#gh-dark-mode-only" alt="GitHub Stats" />
+    <img width="49%" src="https://raw.githubusercontent.com/nhat092005/github-stats/generated/overview.svg#gh-light-mode-only" alt="GitHub Stats" />
+    <img width="49%" src="https://raw.githubusercontent.com/nhat092005/github-stats/generated/languages.svg#gh-dark-mode-only" alt="Most Used Languages" />
+    <img width="49%" src="https://raw.githubusercontent.com/nhat092005/github-stats/generated/languages.svg#gh-light-mode-only" alt="Most Used Languages" />
   </a>
 </p>
 
