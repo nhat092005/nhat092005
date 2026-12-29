@@ -7,26 +7,28 @@
 ![](https://komarev.com/ghpvc/?username=nhat092005)
 
 ```bash
-cat profile.txt
 Name      : Minh Nhat
-Role      : Embedded Linux Engineer
+Role      : Embedded Engineer
 Location  : HCMC, VN
 Email     : minhnhat092005@gmail.com
 GitHub    : github.com/nhat092005
 LinkedIn  : linkedin.com/in/minhnhat092005
 
-Programming           : C/C++, Python, Bash
-OS & Platforms        : Embedded Linux (Buildroot, Yocto), FreeRTOS (ESP32)
-SoC & MCU             : AM335x (BeagleBone Black), BCM2711 (Raspberry Pi 4), ESP32, STM32
-Software & BSP        : Linux Kernel, Device Tree, Kernel Modules, Kconfig, U-Boot, ESP-IDF, STM32 HAL, LVGL, Qt6/QML
-Interfaces & Protocols: GPIO, UART, I2C, SPI, BLE, MQTT, TCP/IP, OTA
-Development Tools     : GCC Toolchain, Make, CMake, BitBake, Git, Docker, GitHub Actions
-PCB Design            : KiCad, Altium Designer
+Languages       : C, C++, Python, Bash
+Embedded Linux  : Yocto, Buildroot, U-Boot, Device Tree, Device Drivers
+MCU & RTOS      : STM32, ESP32 (ESP-IDF), FreeRTOS
+SoC Platforms   : Renesas (RZ/V2L, RZ/V2H, R-Car V4H), RK3588S (Orange Pi 5),
+                  AM335x (BeagleBone Black), BCM2711 (Raspberry Pi 4)
+Protocols & IoT : UART, I2C, SPI, BLE, MQTT, HTTP, OTA
+Tools           : Git, CMake, Make, Jira
+PCB Design      : KiCad
 ```
 
 ## Current Projects
 
 ### Embedded Linux / BSP
+* **[RK3588-PPE](https://github.com/nhat092005/rk3588)** - PPE detection on the Orange Pi 5 (RK3588) NPU: YOLO training, RKNN export, and C++ camera app.
+* **[SMARC-RZV2L](https://github.com/nhat092005/smarc-rzv2l)** - Yocto image build and boot runbook for the RZ/V2L SMARC EVK, with prebuilt SD card image and toolchain.
 * **[BeagleBone-Optimal](https://github.com/nhat092005/beaglebone-optimal)** - Yocto BSP for BeagleBone Black with custom sensor driver, fast boot (~1.3s), and Qt6 dashboard.
 * **[Raspberry-OS](https://github.com/nhat092005/build-os)** - Custom embedded Linux OS with Buildroot.
 
